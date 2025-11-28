@@ -9,7 +9,7 @@
 
 **Bewijs:**
 
-* [[bewijslink](https://github.com/yassineAk1/look-and-feel-corporate-identity/issues/11)]()
+* [github issue](https://github.com/yassineAk1/look-and-feel-corporate-identity/issues/11)
 
 
 ---
